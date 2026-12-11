@@ -1,0 +1,8 @@
+yt-dlp
+faster-whisper
+edge-tts
+pydub
+librosa
+numpy
+scipy
+tqdm
